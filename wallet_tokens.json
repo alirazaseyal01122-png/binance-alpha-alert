@@ -83,13 +83,6 @@
     "symbol": "ZFI",
     "launchTime": "1798050971000"
   },
-  "1:0x839773eeef0b676c5fd38ff417dd3c1f5876e078": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x839773eeef0b676c5fd38ff417dd3c1f5876e078",
-    "symbol": "ETHBENCH",
-    "launchTime": "1798030163000"
-  },
   "1:0xdfe84361c968c7a55aabe03766fa214d010c5694": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -131,6 +124,20 @@
     "contractAddress": "0x0059188d454c858d069de5053fd4ca0dddd4a836",
     "symbol": "DYPE",
     "launchTime": "1796906615000"
+  },
+  "1:0xee7ccb0d37a12862e7f92f6c92a93d9c2d304266": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0xee7ccb0d37a12862e7f92f6c92a93d9c2d304266",
+    "symbol": "wAMDx",
+    "launchTime": "1796884319000"
+  },
+  "1:0xe2047ee3bddb5c99ae428ab83df63f8730698e30": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0xe2047ee3bddb5c99ae428ab83df63f8730698e30",
+    "symbol": "wMUx",
+    "launchTime": "1796884235000"
   },
   "1:0x4978a781d4bcbed87358909154371f710a881c58": {
     "chainId": "1",
@@ -300,13 +307,6 @@
     "symbol": "GROKLET",
     "launchTime": "1792227143000"
   },
-  "1:0x5f70421f9bba9819bda66ff10a2cbdafcfd1a1f4": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x5f70421f9bba9819bda66ff10a2cbdafcfd1a1f4",
-    "symbol": "CLAWHOG",
-    "launchTime": "1791494483000"
-  },
   "1:0x4bcb20f928e446cbd05ddd28576299399d82580e": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -335,12 +335,12 @@
     "symbol": "OUSD",
     "launchTime": "1790813831000"
   },
-  "1:0xfed863b6a995be69c2bbc5089bcda5414793ce24": {
+  "1:0x02d54e48ea4dd76a408a7175d466bb8f578c0e93": {
     "chainId": "1",
     "chainName": "Ethereum",
-    "contractAddress": "0xfed863b6a995be69c2bbc5089bcda5414793ce24",
-    "symbol": "CZR",
-    "launchTime": "1790757767000"
+    "contractAddress": "0x02d54e48ea4dd76a408a7175d466bb8f578c0e93",
+    "symbol": "PNT",
+    "launchTime": "1790758667000"
   },
   "1:0xf400252beb2955450212bf17de0f15fbd62968f7": {
     "chainId": "1",
@@ -355,13 +355,6 @@
     "contractAddress": "0xa1313eb9f3a445606d9583bcac3ebeb56a858279",
     "symbol": "TAC",
     "launchTime": "1790100347000"
-  },
-  "1:0x57737ded3870e43fed7d80d31e0ced3d5fb0cccc": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x57737ded3870e43fed7d80d31e0ced3d5fb0cccc",
-    "symbol": "wildebeest",
-    "launchTime": "1789807703000"
   },
   "1:0x47accd13264d8f954105256faac8376ce6a55999": {
     "chainId": "1",
@@ -384,13 +377,6 @@
     "symbol": "STOCKER",
     "launchTime": "1788476315000"
   },
-  "1:0x5886e4d8d6a41a5ea2f3f77f23d7a7e942d581f1": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x5886e4d8d6a41a5ea2f3f77f23d7a7e942d581f1",
-    "symbol": "KLIK",
-    "launchTime": "1788389507000"
-  },
   "1:0x9102a20f4ad56026eeffa8e121b14a9f7575f43f": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -398,12 +384,40 @@
     "symbol": "PACT",
     "launchTime": "1788075299000"
   },
+  "1:0xe840946ffebcd66b7c4e95095effafadfa0d0e56": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0xe840946ffebcd66b7c4e95095effafadfa0d0e56",
+    "symbol": "wMETAx",
+    "launchTime": "1787884619000"
+  },
+  "1:0x166fbe68274b6a47e025f4ba17388c539f1fa1d0": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x166fbe68274b6a47e025f4ba17388c539f1fa1d0",
+    "symbol": "wMSFTx",
+    "launchTime": "1787884319000"
+  },
+  "1:0x943bf64d566c32a2bcd41ac92fb63c111cc9de8f": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x943bf64d566c32a2bcd41ac92fb63c111cc9de8f",
+    "symbol": "wAAPLx",
+    "launchTime": "1787883935000"
+  },
   "1:0x118b70df4f06fa5678e7d543e6066e028c8ea0c0": {
     "chainId": "1",
     "chainName": "Ethereum",
     "contractAddress": "0x118b70df4f06fa5678e7d543e6066e028c8ea0c0",
     "symbol": "KITE",
     "launchTime": "1787803619000"
+  },
+  "1:0x4c1ae29c159838fc1b224636e28e086eb69101f7": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x4c1ae29c159838fc1b224636e28e086eb69101f7",
+    "symbol": "wQQQx",
+    "launchTime": "1787661299000"
   },
   "1:0x33e8f279032eb970eea519260e46213414f889b8": {
     "chainId": "1",
@@ -496,13 +510,6 @@
     "symbol": "STARMIND",
     "launchTime": "1782257483000"
   },
-  "1:0xad29f2723fcdbcf665f210f25e06f97477e417cf": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0xad29f2723fcdbcf665f210f25e06f97477e417cf",
-    "symbol": "GRVT",
-    "launchTime": "1782213095000"
-  },
   "1:0x99991c6aabba5a096f24f250b73580f5179b9999": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -544,6 +551,20 @@
     "contractAddress": "0xf326c8c9a691319f6330e27aa4a39f2d22c88dc5",
     "symbol": "ZEST",
     "launchTime": "1780485167000"
+  },
+  "1:0x5f907f5a55f257c61463cd4d10ede35dfc7dede9": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x5f907f5a55f257c61463cd4d10ede35dfc7dede9",
+    "symbol": "SHIBEUS",
+    "launchTime": "1780052015000"
+  },
+  "1:0x759f8b83db57033aed95545694f6ada480b6e987": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x759f8b83db57033aed95545694f6ada480b6e987",
+    "symbol": "DOGEUS",
+    "launchTime": "1779887735000"
   },
   "1:0x07696dcab55e62cfef953666b29fe1970518cb00": {
     "chainId": "1",
@@ -699,13 +720,6 @@
     "symbol": "KIMCHI",
     "launchTime": "1771362707000"
   },
-  "1:0xce6170ea245dc8d1f275a710a062b70f125f0110": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0xce6170ea245dc8d1f275a710a062b70f125f0110",
-    "symbol": "FXRP",
-    "launchTime": "1771322747000"
-  },
   "1:0x031de51f3e8016514bd0963d0b2ab825a591db9a": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -768,6 +782,13 @@
     "contractAddress": "0x2798b1cc5a993085e8a9d46e80499f1b63f42204",
     "symbol": "GWEI",
     "launchTime": "1768997555000"
+  },
+  "1:0xd29191a6d2aae7c0e60f4722018832addf4b9831": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0xd29191a6d2aae7c0e60f4722018832addf4b9831",
+    "symbol": "PEPENODE",
+    "launchTime": "1767880763000"
   },
   "1:0xd34a99bc0f67ae1bbd63c660e6d0b0dd03e263b7": {
     "chainId": "1",
@@ -881,6 +902,13 @@
     "symbol": "JPYC",
     "launchTime": "1761542555000"
   },
+  "1:0x5a9610919f5e81183823a2be4bd1beb2b4da2a20": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x5a9610919f5e81183823a2be4bd1beb2b4da2a20",
+    "symbol": "APR",
+    "launchTime": "1761209291000"
+  },
   "1:0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -894,13 +922,6 @@
     "contractAddress": "0x3ca20831ebea5c99aa6e574d83f0a7c733f7e4d0",
     "symbol": "CHMPSTR",
     "launchTime": "1760716799000"
-  },
-  "1:0xb1df24f72c3d4962581c80aa543c95defdf6daa1": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0xb1df24f72c3d4962581c80aa543c95defdf6daa1",
-    "symbol": "BHC",
-    "launchTime": "1760589683000"
   },
   "1:0x516d31321928700c6b4fb0db0c8c6bc5d6799787": {
     "chainId": "1",
@@ -916,26 +937,12 @@
     "symbol": "YB",
     "launchTime": "1760390519000"
   },
-  "1:0xea75cb12bbe6232eb082b365f450d3fe06d02fb3": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0xea75cb12bbe6232eb082b365f450d3fe06d02fb3",
-    "symbol": "Ashva",
-    "launchTime": "1760345927000"
-  },
   "1:0xaeeaa594e7dc112d67b8547fe9767a02c15b5597": {
     "chainId": "1",
     "chainName": "Ethereum",
     "contractAddress": "0xaeeaa594e7dc112d67b8547fe9767a02c15b5597",
     "symbol": "ANVL",
     "launchTime": "1759948823000"
-  },
-  "1:0x949c255362e21042b26cf6a6b54cbb218b50090c": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x949c255362e21042b26cf6a6b54cbb218b50090c",
-    "symbol": "HARIKO",
-    "launchTime": "1759782455000"
   },
   "1:0x0ca7244f798765de51a2b911f16ebcb7367362d1": {
     "chainId": "1",
@@ -999,6 +1006,13 @@
     "contractAddress": "0xc50673edb3a7b94e8cad8a7d4e0cd68864e33edf",
     "symbol": "PNKSTR",
     "launchTime": "1757178887000"
+  },
+  "1:0x30a25cc9c9eade4d4d9e9349be6e68c3411367d3": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x30a25cc9c9eade4d4d9e9349be6e68c3411367d3",
+    "symbol": "PTB",
+    "launchTime": "1756898855000"
   },
   "1:0x0a26c80be4e060e688d7c23addb92cbb5d2c9eca": {
     "chainId": "1",
@@ -1090,13 +1104,6 @@
     "contractAddress": "0x699ccf919c1dfdfa4c374292f42cadc9899bf753",
     "symbol": "VSN",
     "launchTime": "1752667523000"
-  },
-  "1:0x66a5cfb2e9c529f14fe6364ad1075df3a649c0a5": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x66a5cfb2e9c529f14fe6364ad1075df3a649c0a5",
-    "symbol": "ZK",
-    "launchTime": "1752573839000"
   },
   "1:0x45e02bc2875a2914c4f585bbf92a6f28bc07cb70": {
     "chainId": "1",
@@ -1287,6 +1294,13 @@
     "symbol": "PTC",
     "launchTime": "1744714247000"
   },
+  "1:0x3f80b1c54ae920be41a77f8b902259d48cf24ccf": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x3f80b1c54ae920be41a77f8b902259d48cf24ccf",
+    "symbol": "KERNEL",
+    "launchTime": "1744624079000"
+  },
   "1:0xd55c9fb62e176a8eb6968f32958fefdd0962727e": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -1329,6 +1343,13 @@
     "symbol": "LEO",
     "launchTime": "1744170011000"
   },
+  "1:0x470ebf5f030ed85fc1ed4c2d36b9dd02e77cf1b7": {
+    "chainId": "1",
+    "chainName": "Ethereum",
+    "contractAddress": "0x470ebf5f030ed85fc1ed4c2d36b9dd02e77cf1b7",
+    "symbol": "TEMPLE",
+    "launchTime": "1743709559000"
+  },
   "1:0xe9a95d175a5f4c9369f3b74222402eb1b837693b": {
     "chainId": "1",
     "chainName": "Ethereum",
@@ -1343,40 +1364,201 @@
     "symbol": "BIGTIME",
     "launchTime": "1743587603000"
   },
-  "1:0x3b50805453023a91a8bf641e279401a0b23fa6f9": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x3b50805453023a91a8bf641e279401a0b23fa6f9",
-    "symbol": "REZ",
-    "launchTime": "1743479243000"
-  },
-  "1:0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
-    "symbol": "PPT",
-    "launchTime": "1743131303000"
-  },
-  "1:0x94314a14df63779c99c0764a30e0cd22fa78fc0e": {
-    "chainId": "1",
-    "chainName": "Ethereum",
-    "contractAddress": "0x94314a14df63779c99c0764a30e0cd22fa78fc0e",
-    "symbol": "EPIC",
-    "launchTime": "1741853783000"
-  },
-  "56:0xca52000000000000000000aac000a33c6a0a7777": {
+  "56:0xca52000000000000000000b21ec581f00f0b7777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000aac000a33c6a0a7777",
-    "symbol": "灭霸",
-    "launchTime": "1798570528000"
+    "contractAddress": "0xca52000000000000000000b21ec581f00f0b7777",
+    "symbol": "吉羊",
+    "launchTime": "1798588840000"
   },
-  "56:0xc6758221c80543b381417b77ca7c34c140787c78": {
+  "56:0xca5200000000000000000054425dcb00a59d7777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0xc6758221c80543b381417b77ca7c34c140787c78",
-    "symbol": "蚂蚁帝国🔥",
-    "launchTime": "1798570435750"
+    "contractAddress": "0xca5200000000000000000054425dcb00a59d7777",
+    "symbol": "GOAT",
+    "launchTime": "1798588567000"
+  },
+  "56:0xcbe45d828379bb734eb7528570deb5e4d7cf828d": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xcbe45d828379bb734eb7528570deb5e4d7cf828d",
+    "symbol": "WHAL🏆",
+    "launchTime": "1798588447000"
+  },
+  "56:0xca52000000000000000000d6dfb56df6c4387777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000d6dfb56df6c4387777",
+    "symbol": "美羊羊",
+    "launchTime": "1798588398000"
+  },
+  "56:0xca520000000000000000008bf3917cb81a2c7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000008bf3917cb81a2c7777",
+    "symbol": "建国",
+    "launchTime": "1798588137000"
+  },
+  "56:0xca5200000000000000000037fec4c25131787777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca5200000000000000000037fec4c25131787777",
+    "symbol": "AI",
+    "launchTime": "1798587415000"
+  },
+  "56:0xca520000000000000000001404e000a38ea97777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000001404e000a38ea97777",
+    "symbol": "AI",
+    "launchTime": "1798587173000"
+  },
+  "56:0xca52000000000000000000c8106b4185b8da7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000c8106b4185b8da7777",
+    "symbol": "羊",
+    "launchTime": "1798587094000"
+  },
+  "56:0x38560ccb3a48be3694c6eac5625f6fc59b1f7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x38560ccb3a48be3694c6eac5625f6fc59b1f7777",
+    "symbol": "SPOTTY",
+    "launchTime": "1798587040000"
+  },
+  "56:0x4c9de47c8977b1c167b78dad1be70951ae687777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x4c9de47c8977b1c167b78dad1be70951ae687777",
+    "symbol": "最后的香格里拉",
+    "launchTime": "1798586810000"
+  },
+  "56:0xca520000000000000000005ae17a611360d77777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000005ae17a611360d77777",
+    "symbol": "最后的香格",
+    "launchTime": "1798586623000"
+  },
+  "56:0xca52000000000000000000c325627895a70f7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000c325627895a70f7777",
+    "symbol": "GROK",
+    "launchTime": "1798586009000"
+  },
+  "56:0xd8ca291151270372b02bdcb0cb556ee983257777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xd8ca291151270372b02bdcb0cb556ee983257777",
+    "symbol": "一直绿",
+    "launchTime": "1798585620000"
+  },
+  "56:0x3c22619ad820f49430fb8fa87edc678bee827777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x3c22619ad820f49430fb8fa87edc678bee827777",
+    "symbol": "币安骑士",
+    "launchTime": "1798584289000"
+  },
+  "56:0xca52000000000000000000de07a9cdf8594b7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000de07a9cdf8594b7777",
+    "symbol": "NEO",
+    "launchTime": "1798582969000"
+  },
+  "56:0x76f53c2051e6db4631457a4b863f9157b71b7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x76f53c2051e6db4631457a4b863f9157b71b7777",
+    "symbol": "ZKore",
+    "launchTime": "1798580754000"
+  },
+  "56:0x9ff2e5f9503f524978c07360506b02b4ab477777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x9ff2e5f9503f524978c07360506b02b4ab477777",
+    "symbol": "RETARDS",
+    "launchTime": "1798579157000"
+  },
+  "56:0xca52000000000000000000173f36f034f1f07777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000173f36f034f1f07777",
+    "symbol": "星星",
+    "launchTime": "1798576918000"
+  },
+  "56:0xca52000000000000000000d2114efc2c2fb67777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000d2114efc2c2fb67777",
+    "symbol": "奶龙",
+    "launchTime": "1798576768000"
+  },
+  "56:0xca520000000000000000005fedddcd6112487777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000005fedddcd6112487777",
+    "symbol": "松树短剧",
+    "launchTime": "1798575359000"
+  },
+  "56:0xca52000000000000000000a25b3d66f4290c7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000a25b3d66f4290c7777",
+    "symbol": "松果短剧",
+    "launchTime": "1798575240000"
+  },
+  "56:0xca520000000000000000005f98733eab70717777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000005f98733eab70717777",
+    "symbol": "PINEDRAMA",
+    "launchTime": "1798575134000"
+  },
+  "56:0x8de50536f0cf10db265f2c5770111ebeda947777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0x8de50536f0cf10db265f2c5770111ebeda947777",
+    "symbol": "PINEDRAMA",
+    "launchTime": "1798575106000"
+  },
+  "56:0xca52000000000000000000d351f932c2b36c7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000d351f932c2b36c7777",
+    "symbol": "BNBGUY",
+    "launchTime": "1798573659000"
+  },
+  "56:0xca5200000000000000000099ac322b59ff7a7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca5200000000000000000099ac322b59ff7a7777",
+    "symbol": "Supertrump",
+    "launchTime": "1798572209000"
+  },
+  "56:0xca52000000000000000000348cb80e1324207777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000348cb80e1324207777",
+    "symbol": "米耶",
+    "launchTime": "1798571959000"
+  },
+  "56:0xca520000000000000000000628f809427b1b7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000000628f809427b1b7777",
+    "symbol": "小浣熊",
+    "launchTime": "1798571833000"
+  },
+  "56:0xca52000000000000000000cce9c4c7344e1d7777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000cce9c4c7344e1d7777",
+    "symbol": "诛仙台",
+    "launchTime": "1798571637000"
   },
   "56:0x7120139acaa8d9a75ef3b5501afa902d034b7777": {
     "chainId": "56",
@@ -1392,12 +1574,12 @@
     "symbol": "米老霸",
     "launchTime": "1798570271000"
   },
-  "56:0x7f84608d77a9bddf2fe053736da9adc4edfb3148": {
+  "56:0x49e2be53ee88d1c6a6e6e3207051e3372aa07777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0x7f84608d77a9bddf2fe053736da9adc4edfb3148",
-    "symbol": "QRSN",
-    "launchTime": "1798570105000"
+    "contractAddress": "0x49e2be53ee88d1c6a6e6e3207051e3372aa07777",
+    "symbol": "bNear",
+    "launchTime": "1798570250000"
   },
   "56:0xdd951043da4765d8124ae0847394d6a1339e7777": {
     "chainId": "56",
@@ -1406,12 +1588,12 @@
     "symbol": "蜻蜓王",
     "launchTime": "1798570091000"
   },
-  "56:0x9cdf1c207b4346a66c0ecb6385e3b56304cc4058": {
+  "56:0xca520000000000000000005b7c40033196997777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0x9cdf1c207b4346a66c0ecb6385e3b56304cc4058",
-    "symbol": "🦊SAM",
-    "launchTime": "1798569907000"
+    "contractAddress": "0xca520000000000000000005b7c40033196997777",
+    "symbol": "灭霸",
+    "launchTime": "1798570019000"
   },
   "56:0xca5200000000000000000061b0973f26843c7777": {
     "chainId": "56",
@@ -1419,13 +1601,6 @@
     "contractAddress": "0xca5200000000000000000061b0973f26843c7777",
     "symbol": "灭霸",
     "launchTime": "1798569838000"
-  },
-  "56:0x992a3eebbf1752cc900306809372759f1f1da365": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x992a3eebbf1752cc900306809372759f1f1da365",
-    "symbol": "量脉",
-    "launchTime": "1798569573000"
   },
   "56:0xca52000000000000000000e6aa2f0845e56c7777": {
     "chainId": "56",
@@ -1455,12 +1630,19 @@
     "symbol": "灭霸",
     "launchTime": "1798568849000"
   },
-  "56:0xca52000000000000000000ab24bca415bbe77777": {
+  "56:0x7baaefde33bd3504831126cb1edbe38e913a4444": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000ab24bca415bbe77777",
-    "symbol": "Poutine",
-    "launchTime": "1798568544000"
+    "contractAddress": "0x7baaefde33bd3504831126cb1edbe38e913a4444",
+    "symbol": "GOAT",
+    "launchTime": "1798568691000"
+  },
+  "56:0xca52000000000000000000179a57ee88a5997777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000179a57ee88a5997777",
+    "symbol": "肖恩",
+    "launchTime": "1798568130000"
   },
   "56:0xca52000000000000000000d1d4f75523904e7777": {
     "chainId": "56",
@@ -1503,13 +1685,6 @@
     "contractAddress": "0xca52000000000000000000194b6bcac04ad87777",
     "symbol": "Terminus",
     "launchTime": "1798565001000"
-  },
-  "56:0xca5200000000000000000029784648d539497777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca5200000000000000000029784648d539497777",
-    "symbol": "豹发",
-    "launchTime": "1798564347000"
   },
   "56:0xca52000000000000000000375c414467f7817777": {
     "chainId": "56",
@@ -1567,13 +1742,6 @@
     "symbol": "Alpha",
     "launchTime": "1798562624000"
   },
-  "56:0xca52000000000000000000d7f59f1ec12add7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000d7f59f1ec12add7777",
-    "symbol": "Moonbase",
-    "launchTime": "1798562585000"
-  },
   "56:0xca52000000000000000000764cede5d979ea7777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -1615,13 +1783,6 @@
     "contractAddress": "0x2b33ac5bcc868fcb856fed98cd44fd2dcb337777",
     "symbol": "羊一2027",
     "launchTime": "1798561073000"
-  },
-  "56:0xca5200000000000000000032a2b4e2532d617777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca5200000000000000000032a2b4e2532d617777",
-    "symbol": "Auda City",
-    "launchTime": "1798560970000"
   },
   "56:0xca520000000000000000003b48db6ee1e7377777": {
     "chainId": "56",
@@ -1671,13 +1832,6 @@
     "contractAddress": "0xca520000000000000000005d2f3887544a667777",
     "symbol": "日心说",
     "launchTime": "1798559581000"
-  },
-  "56:0xca52000000000000000000a44a96ccc43ca97777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000a44a96ccc43ca97777",
-    "symbol": "nico",
-    "launchTime": "1798559323000"
   },
   "56:0xca520000000000000000009dc041ffb7830b7777": {
     "chainId": "56",
@@ -1742,12 +1896,12 @@
     "symbol": "WORKEN",
     "launchTime": "1798557456000"
   },
-  "56:0xca52000000000000000000bf4130d5c631cf7777": {
+  "56:0xca52000000000000000000d11e25383554517777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000bf4130d5c631cf7777",
-    "symbol": "冲浪",
-    "launchTime": "1798557231000"
+    "contractAddress": "0xca52000000000000000000d11e25383554517777",
+    "symbol": "猪麦麦",
+    "launchTime": "1798556942000"
   },
   "56:0xca520000000000000000005d557b4e9339dc7777": {
     "chainId": "56",
@@ -1784,13 +1938,6 @@
     "symbol": "FLORKING",
     "launchTime": "1798555959000"
   },
-  "56:0xca52000000000000000000e2d1998ad32e377777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000e2d1998ad32e377777",
-    "symbol": "FLORKING",
-    "launchTime": "1798555942000"
-  },
   "56:0xca520000000000000000000263d99708a3767777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -1812,13 +1959,6 @@
     "symbol": "巨浪",
     "launchTime": "1798555754000"
   },
-  "56:0xca52000000000000000000ce66615cfae0fe7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000ce66615cfae0fe7777",
-    "symbol": "登月",
-    "launchTime": "1798555642000"
-  },
   "56:0xca520000000000000000008106719ce2ccdf7777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -1839,13 +1979,6 @@
     "contractAddress": "0xca52000000000000000000836e503698e3817777",
     "symbol": "中文",
     "launchTime": "1798555372000"
-  },
-  "56:0xca52000000000000000000d49b8b73ef678b7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000d49b8b73ef678b7777",
-    "symbol": "弄潮儿",
-    "launchTime": "1798555296000"
   },
   "56:0xca5200000000000000000071775772eb03157777": {
     "chainId": "56",
@@ -1874,13 +2007,6 @@
     "contractAddress": "0xe193b45e1b2567333a4bdf11b2859ac5a5837777",
     "symbol": "华流",
     "launchTime": "1798554157000"
-  },
-  "56:0x53c3c931e69848e0b3dc0a8ea6f8b600a35b7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x53c3c931e69848e0b3dc0a8ea6f8b600a35b7777",
-    "symbol": "造浪",
-    "launchTime": "1798553922000"
   },
   "56:0x28cbf9462012538922ee10178154c1fda6eb7777": {
     "chainId": "56",
@@ -1980,13 +2106,6 @@
     "symbol": "ベル",
     "launchTime": "1798552190000"
   },
-  "56:0x6b0e84a698d2979d0b4f92a86639af24fa3fffff": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x6b0e84a698d2979d0b4f92a86639af24fa3fffff",
-    "symbol": "Btc4",
-    "launchTime": "1798552149000"
-  },
   "56:0xca520000000000000000005c1b54892aaf257777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -2008,12 +2127,12 @@
     "symbol": "驼吉吉",
     "launchTime": "1798551629000"
   },
-  "56:0xda4949bda16882218e0dc3c10eab537d9f667777": {
+  "56:0xca520000000000000000005b5d454a746a097777": {
     "chainId": "56",
     "chainName": "BNB Chain",
-    "contractAddress": "0xda4949bda16882218e0dc3c10eab537d9f667777",
+    "contractAddress": "0xca520000000000000000005b5d454a746a097777",
     "symbol": "羴羴",
-    "launchTime": "1798551502000"
+    "launchTime": "1798551503000"
   },
   "56:0xca5200000000000000000072d6bfed53c0c07777": {
     "chainId": "56",
@@ -2183,19 +2302,26 @@
     "symbol": "Baby Sheep",
     "launchTime": "1798548745000"
   },
+  "56:0xca52000000000000000000be3d93358f28317777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000be3d93358f28317777",
+    "symbol": "미코",
+    "launchTime": "1798548531000"
+  },
+  "56:0xca520000000000000000002d57e4d35cc5677777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca520000000000000000002d57e4d35cc5677777",
+    "symbol": "小破球儿",
+    "launchTime": "1798548510000"
+  },
   "56:0x92e578f9430383b6c467a3010a02efc087847777": {
     "chainId": "56",
     "chainName": "BNB Chain",
     "contractAddress": "0x92e578f9430383b6c467a3010a02efc087847777",
     "symbol": "George",
     "launchTime": "1798548413000"
-  },
-  "56:0x0d7b4a0b1bea986221588f6471ad4dca03e47777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x0d7b4a0b1bea986221588f6471ad4dca03e47777",
-    "symbol": "DNA",
-    "launchTime": "1798548374000"
   },
   "56:0xca52000000000000000000436827aac540bb7777": {
     "chainId": "56",
@@ -2309,13 +2435,6 @@
     "symbol": "大结果",
     "launchTime": "1798545486000"
   },
-  "56:0x092d302841b0d1ba18f1c4451ba3724aaa527777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x092d302841b0d1ba18f1c4451ba3724aaa527777",
-    "symbol": "QCAST",
-    "launchTime": "1798545032000"
-  },
   "56:0x30e8fc2b66d6ab2d03f091a614327db31c257777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -2414,13 +2533,6 @@
     "symbol": "克罗星",
     "launchTime": "1798541996000"
   },
-  "56:0x44b2f8d24eca4c1ec617dbd0112fd41573d97777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x44b2f8d24eca4c1ec617dbd0112fd41573d97777",
-    "symbol": "Clint",
-    "launchTime": "1798541402000"
-  },
   "56:0x521be23bb5f6d5d7a9e105568f746a1c52067777": {
     "chainId": "56",
     "chainName": "BNB Chain",
@@ -2469,13 +2581,6 @@
     "contractAddress": "0x99931b77e9379a9ee4766b95af3bca2538ce7777",
     "symbol": "火蝴蝶",
     "launchTime": "1798538254000"
-  },
-  "56:0x205aeedcea8beaf4998f389ea0c8a58542b77777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x205aeedcea8beaf4998f389ea0c8a58542b77777",
-    "symbol": "AYAKA",
-    "launchTime": "1798538070000"
   },
   "56:0xca5200000000000000000073d77565a2ee917777": {
     "chainId": "56",
@@ -2540,172 +2645,18 @@
     "symbol": "黄色魔法",
     "launchTime": "1798536625000"
   },
+  "56:0xca52000000000000000000663491504190167777": {
+    "chainId": "56",
+    "chainName": "BNB Chain",
+    "contractAddress": "0xca52000000000000000000663491504190167777",
+    "symbol": "刁爱青",
+    "launchTime": "1798536608000"
+  },
   "56:0xdaea5b3bd858d28668f61cac898537a5b8347777": {
     "chainId": "56",
     "chainName": "BNB Chain",
     "contractAddress": "0xdaea5b3bd858d28668f61cac898537a5b8347777",
     "symbol": "Max",
     "launchTime": "1798536476000"
-  },
-  "56:0xca52000000000000000000c4b8c2a7f0937a7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000c4b8c2a7f0937a7777",
-    "symbol": "2027",
-    "launchTime": "1798536409000"
-  },
-  "56:0x0c437d3dc5df16a70f6407a3d5033b7b0d4310c5": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x0c437d3dc5df16a70f6407a3d5033b7b0d4310c5",
-    "symbol": "FENGXIA",
-    "launchTime": "1798536212000"
-  },
-  "56:0x2df59dc009745a3a800de134252dd78cb0e37777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x2df59dc009745a3a800de134252dd78cb0e37777",
-    "symbol": "BOC",
-    "launchTime": "1798536098000"
-  },
-  "56:0xca52000000000000000000769b001b06b80f7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000769b001b06b80f7777",
-    "symbol": "垃圾币",
-    "launchTime": "1798535529000"
-  },
-  "56:0xca52000000000000000000b24093bd17805e7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000b24093bd17805e7777",
-    "symbol": "共建",
-    "launchTime": "1798535340000"
-  },
-  "56:0xca52000000000000000000f87215e5f4a7987777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000f87215e5f4a7987777",
-    "symbol": "小微",
-    "launchTime": "1798535264000"
-  },
-  "56:0x7614f668b0e16af99df1a4e41db39c8e35017777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x7614f668b0e16af99df1a4e41db39c8e35017777",
-    "symbol": "赛博骑手",
-    "launchTime": "1798535127000"
-  },
-  "56:0xca52000000000000000000d99e9f936240f57777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000d99e9f936240f57777",
-    "symbol": "镭",
-    "launchTime": "1798534520000"
-  },
-  "56:0xca520000000000000000003b883cee6c58007777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca520000000000000000003b883cee6c58007777",
-    "symbol": "镭-226",
-    "launchTime": "1798534430000"
-  },
-  "56:0xca5200000000000000000001bebbeab72a997777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca5200000000000000000001bebbeab72a997777",
-    "symbol": "碳基小模型",
-    "launchTime": "1798534380000"
-  },
-  "56:0xca5200000000000000000065654f024f753c7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca5200000000000000000065654f024f753c7777",
-    "symbol": "碳基小模型",
-    "launchTime": "1798534321000"
-  },
-  "56:0xca52000000000000000000d71459f3645c6a7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000d71459f3645c6a7777",
-    "symbol": "诺拉",
-    "launchTime": "1798534018000"
-  },
-  "56:0xca52000000000000000000f2b70469e8168b7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000f2b70469e8168b7777",
-    "symbol": "Marvin",
-    "launchTime": "1798533627000"
-  },
-  "56:0xca520000000000000000007d2214de447c217777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca520000000000000000007d2214de447c217777",
-    "symbol": "総",
-    "launchTime": "1798533551000"
-  },
-  "56:0xca5200000000000000000012aaa857c4aab87777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca5200000000000000000012aaa857c4aab87777",
-    "symbol": "新华小羊",
-    "launchTime": "1798533232000"
-  },
-  "56:0xca52000000000000000000de5dae43acf5b47777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000de5dae43acf5b47777",
-    "symbol": "SpaceXCoin",
-    "launchTime": "1798532871000"
-  },
-  "56:0xca520000000000000000006cb803756f45b27777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca520000000000000000006cb803756f45b27777",
-    "symbol": "出金",
-    "launchTime": "1798532814000"
-  },
-  "56:0xca52000000000000000000669924a1410bf37777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000669924a1410bf37777",
-    "symbol": "出金",
-    "launchTime": "1798532800000"
-  },
-  "56:0xca52000000000000000000edf88266e21c827777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000edf88266e21c827777",
-    "symbol": "爱",
-    "launchTime": "1798532601000"
-  },
-  "56:0x4ec3a796fcb7ac0a86598e4d457526502f387777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0x4ec3a796fcb7ac0a86598e4d457526502f387777",
-    "symbol": "谭秦东",
-    "launchTime": "1798532417000"
-  },
-  "56:0xca520000000000000000001834e1206e4eae7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca520000000000000000001834e1206e4eae7777",
-    "symbol": "BANANAS",
-    "launchTime": "1798532245000"
-  },
-  "56:0xca520000000000000000004852380efe523e7777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca520000000000000000004852380efe523e7777",
-    "symbol": "BANANA",
-    "launchTime": "1798532037000"
-  },
-  "56:0xca52000000000000000000949e1e9be9db817777": {
-    "chainId": "56",
-    "chainName": "BNB Chain",
-    "contractAddress": "0xca52000000000000000000949e1e9be9db817777",
-    "symbol": "黄袍",
-    "launchTime": "1798532007000"
   }
 }
